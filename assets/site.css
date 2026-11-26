@@ -1,11 +1,11 @@
 :root {
   color-scheme: light;
-  --paper: #fcfaf5;
-  --cream: #f2eee5;
-  --ink: #232922;
-  --muted: #4d5449;
-  --accent: #375745;
-  --line: #d9d5c9;
+  --paper: #fbf8f1;
+  --cream: #f0e9dc;
+  --ink: #1b2533;
+  --muted: #47515c;
+  --accent: #963e30;
+  --line: #d9cdbb;
   --serif: "Georgia", "Times New Roman", serif;
   --sans: system-ui, sans-serif;
 }
@@ -20,7 +20,6 @@ a:focus-visible { outline: 2px solid #9c4c2f; outline-offset: 4px; }
 .header-inner, .foot { display: flex; justify-content: space-between; align-items: center; gap: 1rem; }
 .header-inner { min-height: 80px; }
 .brand { font: bold 1.63rem/1 var(--serif); text-decoration: none; white-space: nowrap; }
-.brand span { color: var(--accent); }
 nav { display: flex; flex-wrap: wrap; gap: clamp(12px, 2.4vw, 34px); }
 nav a { text-decoration: none; padding-block: .45em; color: var(--muted); font-size: .88rem; font-weight: 600; }
 nav a:hover, nav a[aria-current] { color: var(--accent); box-shadow: inset 0 -2px var(--accent); }
@@ -31,12 +30,7 @@ h1 { letter-spacing: -.072em; font-size: clamp(3.2rem, 6.5vw, 6.15rem); line-hei
 h1 em { color: var(--accent); }
 .dek { max-width: 36ch; margin: 1.6rem 0 1.8rem; color: var(--muted); font-size: clamp(1.02rem, 1.5vw, 1.18rem); }
 .button { display: inline-flex; gap: 1.2rem; align-items: center; border-radius: 100px; background: var(--accent); color: white; text-decoration: none; padding: .78rem 1.25rem; font-size: .88rem; font-weight: 650; }
-.button:hover { background: #253e30; }
-.hero-figure { margin: 0; }
-.hero-figure img { width: 100%; height: auto; aspect-ratio: 1.33; object-fit: cover; display: block; border-radius: .95rem; background: #ddd8c6; }
-figcaption { display: flex; align-items: baseline; flex-wrap: wrap; gap: .55rem; font-size: .77rem; color: var(--muted); margin-top: .65rem; }
-figcaption > span:first-child { color: var(--accent); }
-.credit { margin-left: auto; }
+.button:hover { background: #743025; }
 .explore, .reflection { background: var(--cream); padding-block: 52px 62px; }
 h2 { font-size: clamp(2rem, 4vw, 3.45rem); letter-spacing: -.055em; line-height: 1.06; }
 .cards { margin-top: 1.75rem; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; }
@@ -93,4 +87,50 @@ footer { border-top: 1px solid var(--line); }
   transform: rotate(-45deg);
   transform-origin: right;
   translate: -100% 0;
+}
+
+.brand { display: inline-flex; align-items: center; gap: .65rem; }
+.brand-mark {
+  width: .64em;
+  height: .64em;
+  border: 1px solid var(--accent);
+  box-shadow: inset 0 0 0 3px var(--paper), inset 0 0 0 5px var(--accent);
+  transform: rotate(45deg);
+}
+.hero { grid-template-columns: 1fr 1fr; }
+.chapter-panel {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  min-width: 0;
+  min-height: clamp(21rem, 38vw, 33rem);
+  padding: clamp(1.6rem, 4.5vw, 4.5rem);
+  color: var(--paper);
+  background: repeating-linear-gradient(135deg, transparent 0 4px, #f9e8c006 4px 5px), #202c3d;
+  border-radius: .85rem;
+}
+.chapter-panel::before {
+  content: "";
+  position: absolute;
+  inset: .7rem;
+  pointer-events: none;
+  border: 1px solid #e9c8a86b;
+  border-radius: .45rem;
+}
+.chapter-panel .eyebrow { color: #f1c4ab; }
+.chapter-word { margin: .05em 0; font: 400 clamp(5rem, 12vw, 10rem)/.95 var(--serif); letter-spacing: -.09em; }
+.chapter-word span { color: #e6a78f; }
+.chapter-definition { margin: .55rem 0 1.55rem; font: 1.25rem/1.3 var(--serif); }
+.chapter-detail { width: fit-content; padding-top: .95rem; border-top: 1px solid #e9c8a86b; margin: 0; color: #f3dfcd; font-size: .84rem; }
+.source-note { font-size: .88rem; }
+.story-choices { display: grid; gap: .75rem; margin: 1.4rem 0 2.5rem; }
+.story-choices details { border: 1px solid var(--line); border-radius: .55rem; background: var(--cream); }
+.story-choices summary { cursor: pointer; padding: 1rem 1.15rem; color: var(--accent); font-weight: 700; }
+.story-choices summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: .55rem; }
+.story-choices details > div { padding: .9rem 1.15rem .35rem; border-top: 1px solid var(--line); }
+.resource-list h2 { margin-top: 1.5rem; }
+@media (max-width: 630px) {
+  .hero { grid-template-columns: 1fr; }
+  .chapter-word { font-size: clamp(4rem, 18vw, 6.5rem); }
 }
