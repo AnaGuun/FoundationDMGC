@@ -1,0 +1,7 @@
+# Design reflection
+
+I designed Fieldnotes as a small editorial site because a clear reading path suits a topic that asks visitors to slow down and pay attention to context. The home page leads with a landscape image and an invitation to explore. The navigation stays consistent across the five pages, and each page title explains what readers will find there. The serif headings create a journal-like tone, while the sans-serif body text supports comfortable reading on smaller screens.
+
+I used contrast and hierarchy to distinguish actions from background information, alignment and proximity to connect captions to their images, repetition and consistency to establish familiarity, and balance and whitespace to give each section room. Line guides readers through the resource entries, while rounded shapes, photographic texture, and a warm color palette give the site character. Type, imagery, and space work together to make longer passages approachable.
+
+The resource page applies digital curation by explaining why each source was selected and giving readers a direct path to the original. The Biyelgee case study shows how public documentation can help people discover a living practice while leaving room for community decisions about access and reuse. I also considered the future of digital media through examples like AI-assisted captions and immersive recordings. Both can make material easier to explore, but their value depends on practitioner review, attribution, and clear permissions.
