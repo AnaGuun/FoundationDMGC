@@ -244,3 +244,21 @@ footer { border-top: 1px solid var(--line); }
   .project-panel { min-height: 23rem; }
   .project-motif { inset: 5% 8% auto auto; }
 }
+
+@font-face {
+  font-family: "Noto Sans Mongolian";
+  src: url("noto-sans-mongolian.woff") format("woff");
+  font-display: swap;
+}
+.chapter-name {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: clamp(.9rem, 2.2vw, 2rem);
+}
+.chapter-script {
+  writing-mode: vertical-lr;
+  text-orientation: sideways;
+  color: #f4c27e;
+  font: 400 clamp(2.3rem, 4vw, 3.75rem)/1 "Noto Sans Mongolian", sans-serif;
+}
