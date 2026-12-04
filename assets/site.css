@@ -142,14 +142,27 @@ footer { border-top: 1px solid var(--line); }
 }
 .hero-inner {
   display: grid;
-  grid-template-columns: 1.2fr .8fr;
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr) minmax(0, .8fr);
   align-items: center;
   min-height: clamp(32rem, 76svh, 48rem);
   gap: 2rem;
   padding-block: 3.5rem 4.5rem;
 }
-.hero h1 { font-size: clamp(3.15rem, 7.3vw, 7rem); }
+.hero h1 { font-size: clamp(2.7rem, 6.1vw, 6rem); }
 .hero .dek { max-width: 43ch; }
+.hero-portrait {
+  display: block;
+  width: 100%;
+  max-width: 31rem;
+  height: auto;
+  justify-self: center;
+  filter: brightness(.83) saturate(.75);
+  mask-image:
+    radial-gradient(ellipse 67% 67% at 47% 48%, #000 42%, #000c 62%, transparent 91%),
+    linear-gradient(90deg, transparent, #000 12%, #000 85%, transparent);
+  mask-composite: intersect;
+}
+
 .chapter-panel {
   min-width: 0;
   text-align: center;
@@ -159,14 +172,16 @@ footer { border-top: 1px solid var(--line); }
 .chapter-panel .eyebrow { color: #fff0d7; }
 .chapter-word {
   margin: 0;
-  font: 400 clamp(5rem, 13vw, 12rem)/1 var(--serif);
+  font: 400 clamp(3.1rem, 8.5vw, 8.75rem)/1 var(--serif);
   letter-spacing: -.08em;
 }
 .chapter-word span { color: #f4c27e; }
 .chapter-definition { font: 1.15rem/1.5 var(--serif); }
-@media (max-width: 700px) {
+@media (max-width: 780px) {
   .hero-inner { grid-template-columns: 1fr; min-height: auto; gap: 2rem; padding-block: 3rem 2.5rem; }
-  .chapter-panel { justify-self: end; text-align: right; }
+  .hero-portrait { max-width: 25rem; }
+  .chapter-panel { justify-self: center; }
+  .chapter-word { font-size: clamp(4.3rem, 14vw, 7rem); }
   .steppe-scene {
     background: radial-gradient(ellipse at 95% 65%, #875f3e, #392e29 35%, #171719 70%);
   }

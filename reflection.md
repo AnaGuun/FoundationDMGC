@@ -1,6 +1,6 @@
 # Design reflection
 
-I designed Steppe Stories around a short reading journey for international students encountering Mongolian history for the first time. The home page pairs the word anda with layered silhouettes of the steppe. Large serif type draws attention to the title. The charcoal background and pale text establish contrast, while a gold accent guides readers toward the story.
+I designed Steppe Stories around a short reading journey for international students encountering Mongolian history for the first time. The home page places an illustration of two figures between the title and the term anda, fading its edges into the layered steppe. Large serif type draws attention to the title. The charcoal background and pale text establish contrast, while a gold accent guides readers toward the story.
 
 I used hierarchy and contrast for headings and choices, balance to pair the invitation with the glossary panel, and alignment and proximity to connect source notes with their scenes. Repetition and consistency across the navigation make it easy to return to the story or resources. Whitespace gives readers room to pause. Shape and line define the interactive controls, while the layered horizon adds depth and texture behind the opening title.
 
