@@ -303,3 +303,22 @@ footer { border-top: 1px solid var(--line); }
   .about-intro { grid-template-columns: minmax(0, 1fr); }
   .about-art { width: min(100%, 29rem); justify-self: center; }
 }
+
+.gift-figures {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+  margin-block: 1.5rem;
+}
+.gift-figures figure {
+  margin: 0;
+  border: 1px solid var(--line);
+  background: radial-gradient(ellipse at 50% 32%, #382c22, #1b1b1c 72%);
+}
+.gift-figures img { display: block; width: 100%; height: auto; }
+.gift-figures figcaption { display: grid; gap: .2rem; padding: 0 1rem 1rem; }
+.gift-figures figcaption strong { color: var(--accent); font-family: var(--serif); }
+.gift-figures figcaption > span { color: var(--muted); font-size: .875rem; }
+@media (max-width: 480px) {
+  .gift-figures { grid-template-columns: 1fr; }
+}

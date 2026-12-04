@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="220" viewBox="0 0 360 220" fill="none">
+  <defs>
+    <linearGradient id="bone" x1="0" y1="0" x2="0" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#f1debb"/>
+      <stop offset="1" stop-color="#ab8658"/>
+    </linearGradient>
+    <g id="shagai">
+      <path fill="url(#bone)" stroke="#e3c398" stroke-width="2" d="M0 14C3 4 12 3 23 7c7 3 14 3 20-2C52-2 62 1 66 8c5 7 3 14 0 22-3 9 4 16 2 25-2 10-13 16-23 12-10-4-18-3-25-1C7 71-3 61 1 48c3-9 6-15 2-23-2-4-4-7-3-11Z"/>
+      <path stroke="#785535" stroke-opacity=".8" stroke-width="2" stroke-linecap="round" d="M12 17c7 4 12 6 15 14 4 10-4 16-3 25m23-39c-6 6-8 13-5 20 4 8 7 8 9 16"/>
+      <path stroke="#fff0cf" stroke-opacity=".7" stroke-width="2" stroke-linecap="round" d="M7 12c7-5 14 4 23 4 8 0 14-6 19-8"/>
+    </g>
+  </defs>
+  <path d="M34 174h292" stroke="#997b54" stroke-opacity=".37"/>
+  <ellipse cx="178" cy="162" rx="101" ry="12" fill="#100e0d" opacity=".54"/>
+  <use href="#shagai" transform="translate(105 111) rotate(-16) scale(.9)"/>
+  <use href="#shagai" transform="translate(184 50) rotate(23) scale(1.03)"/>
+  <use href="#shagai" transform="translate(193 125) rotate(-8) scale(.69)"/>
+</svg>
