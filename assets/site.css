@@ -171,3 +171,76 @@ footer { border-top: 1px solid var(--line); }
     background: radial-gradient(ellipse at 95% 65%, #875f3e, #392e29 35%, #171719 70%);
   }
 }
+
+.visually-hidden, .project-selector input {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  clip-path: inset(50%);
+  overflow: hidden;
+  white-space: nowrap;
+}
+.project-gallery { margin: 1.5rem 0 0; min-inline-size: 0; padding: 0; border: 0; }
+.project-selector { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .35rem; }
+.project-selector label {
+  position: relative;
+  display: grid;
+  place-items: center;
+  min-height: 3.25rem;
+  padding: .55rem .3rem;
+  border: 1px solid var(--line);
+  background: #252320;
+  color: var(--ink);
+  cursor: pointer;
+  text-align: center;
+  text-transform: uppercase;
+  font: 700 clamp(.62rem, 1.6vw, .95rem)/1.3 var(--serif);
+  letter-spacing: .09em;
+}
+.project-selector label:hover { background: #302920; }
+.project-selector label:has(:checked) {
+  border-color: var(--accent);
+  color: #ffdda5;
+  background: repeating-linear-gradient(-35deg, #413324 0 1px, #342b21 1px 5px);
+}
+.project-selector label:has(:focus-visible) { outline: 2px solid #ffdda5; outline-offset: 2px; z-index: 1; }
+.project-panel {
+  --glow: #544029;
+  --motif: #ad8454;
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  display: grid;
+  align-items: end;
+  min-height: clamp(21rem, 47vw, 33rem);
+  margin-top: .8rem;
+  padding: clamp(1.3rem, 5vw, 4rem);
+  border: 1px solid var(--line);
+  background:
+    repeating-linear-gradient(157deg, transparent 0 6px, #f4d8b408 6px 7px),
+    radial-gradient(ellipse at 78% 36%, var(--glow), #171615 53%, #101112 88%);
+}
+.project-case { --glow: #344d54; --motif: #83a7b3; }
+.project-resources { --glow: #57453a; --motif: #c1a187; }
+.project-gallery:has(#select-story:checked) .project-panel:not(.project-story),
+.project-gallery:has(#select-case:checked) .project-panel:not(.project-case),
+.project-gallery:has(#select-resources:checked) .project-panel:not(.project-resources) { display: none; }
+.project-motif {
+  position: absolute;
+  z-index: -1;
+  inset: 7% 5% auto auto;
+  font: 400 italic clamp(6.5rem, 24vw, 19rem)/1 var(--serif);
+  letter-spacing: -.1em;
+  color: var(--motif);
+  opacity: .32;
+  pointer-events: none;
+}
+.project-motif span { color: var(--accent); }
+.project-copy { max-width: 36rem; }
+.project-copy h3 { font-size: clamp(2.35rem, 5.4vw, 4.7rem); line-height: 1.02; letter-spacing: -.05em; }
+.project-copy p:not(.eyebrow) { max-width: 43ch; color: var(--muted); }
+@media (max-width: 630px) {
+  .project-panel { min-height: 23rem; }
+  .project-motif { inset: 5% 8% auto auto; }
+}
