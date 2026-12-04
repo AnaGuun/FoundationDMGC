@@ -277,3 +277,29 @@ footer { border-top: 1px solid var(--line); }
   color: #f4c27e;
   font: 400 clamp(2.3rem, 4vw, 3.75rem)/1 "Noto Sans Mongolian", sans-serif;
 }
+
+.about-intro {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.04fr);
+  align-items: center;
+  gap: clamp(1.5rem, 4vw, 4rem);
+  padding-block: clamp(2.75rem, 6vw, 5rem);
+}
+.about-art {
+  background: radial-gradient(ellipse, #544033 0%, transparent 70%);
+}
+.about-art img {
+  display: block;
+  width: 100%;
+  height: auto;
+  filter: brightness(.88) saturate(.8);
+  mask-image:
+    radial-gradient(ellipse 68% 70% at 47% 47%, #000 38%, #000d 59%, transparent 93%),
+    linear-gradient(90deg, transparent, #000 10%, #000 87%, transparent),
+    linear-gradient(0deg, transparent, #000 13%, #000 90%, transparent);
+  mask-composite: intersect;
+}
+@media (max-width: 700px) {
+  .about-intro { grid-template-columns: minmax(0, 1fr); }
+  .about-art { width: min(100%, 29rem); justify-self: center; }
+}
